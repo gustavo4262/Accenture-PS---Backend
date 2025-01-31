@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BinanceProvider\Providers.Binance.csproj" />
+    <ProjectReference Include="..\Providers.Bybit\Providers.Bybit.csproj" />
+    <ProjectReference Include="..\Providers.Coinbase\Providers.Coinbase.csproj" />
+    <ProjectReference Include="..\Providers.Contracts\Providers.Contracts.csproj" />
+    <ProjectReference Include="..\Providers.OKX\Providers.OKX.csproj" />
+  </ItemGroup>
+
+</Project>
